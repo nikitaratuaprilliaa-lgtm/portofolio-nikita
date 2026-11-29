@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>MY PORTFOLIO.</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#moments">Moments</a>
+        <a href="#favorite">Favorite</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <div>
+        <p>WELCOME TO MY WEBSITE</p>
+        <h1>I'm <span>Nikita</span><br>My Personal Portfolio</h1>
+        <p>Halo! Selamat datang di website pribadiku.
+        Yuk, kenali aku lebih dekat!</p>
+        <a href="#about" class="btn">Get to Know Me</a>
+    </div>
+    <img src="images/profil.jpeg" alt="Foto Profil">
+</section>
+
+<section id="about">
+    <p class="subtitle">A LITTLE INTRODUCTION</p>
+    <h1>About Me</h1>
+    <div class="box">
+        <h2>Hi, I'm Nikita!</h2>
+        <p>About Me
+        ✨ Get to Know Me Better!
+        Setiap orang memiliki cerita, perjalanan, dan impiannya masing-masing. Begitu juga dengan saya, Nikita Ratu Aprilia, seorang siswi dari SMK Negeri 8 Semarang jurusan Teknik Jaringan Komputer dan Telekomunikasi (TJKT).
+        Saya memiliki ketertarikan di bidang teknologi, khususnya komputer, jaringan, dan pembuatan website. Saya senang mempelajari hal-hal baru, mencoba pengalaman yang berbeda, serta mengembangkan kemampuan diri.
+        Selain tertarik dengan dunia teknologi, saya juga memiliki hobi membuat berbagai macam camilan dan mencoba resep makanan baru. Bagi saya, mencoba hal baru merupakan salah satu cara untuk mengembangkan kreativitas.
+        Saya adalah seseorang yang suka belajar dan terus berusaha menjadi lebih baik. Ke depannya, saya ingin mengembangkan kemampuan, menambah pengalaman, dan meraih cita-cita menjadi seorang pengusaha.
+        </p>    
+
+            <h3>"Keep learning, keep growing, and never stop dreaming." 💗</h3>
+            
+        </div>
+
+    </div>
+</section>
+
+<section id="hobbies" class="soft">
+    <p class="subtitle">WHAT I ENJOY</p>
+    <h1>My Hobbies</h1>
+    <div class="cards">
+        <div class="card">
+            <h2>♫</h2>
+            <h3>Listening Music</h3>
+            <p>Mendengarkan musik saat santai.</p>
+        </div>
+        <div class="card">
+            <h2>♡</h2>
+            <h3>Taking Photos</h3>
+            <p>Mengabadikan momen berharga.</p>
+        </div>
+        <div class="card">
+            <h2>✎</h2>
+            <h3>Learning</h3>
+            <p>Mempelajari hal-hal baru.</p>
+        </div>
+        <div class="card">
+            <h2>🧁</h2>
+            <h3>Cooking</h3>
+             <p>Suka membuat berbagai macam camilan.</p>
+        </div>
+    </div>
+</section>
+
+<section id="moments">
+    <p class="subtitle">LITTLE THINGS, BIG MEMORIES</p>
+    <h1>My Moments</h1>
+    <div class="gallery">
+        <img src="images/moment1.jpeg" alt="Moment 1">
+        <img src="images/moment2.jpeg" alt="Moment 2">
+        <img src="images/moment3.jpeg" alt="Moment 3">
+    </div>
+</section>
+
+<section id="favorite" class="soft">
+    <p class="subtitle">THINGS I LOVE</p>
+   <!-- FAVORITE VIDEO -->
+<section id="video">
+    <p class="subtitle">MY ENTERTAINMENT</p>
+    <h1>My Favorite Video</h1>
+    <p class="description">
+        Berikut adalah video favoritku saat momen outing class.
+    </p>
+
+    <div class="media-box">
+        <video controls>
+            <source src="videos/favorite.mp4" type="video/mp4">
+        </video>
+    </div>
+</section>
+
+<!-- FAVORITE MUSIC -->
+<section id="music" class="soft">
+    <p class="subtitle">MY FAVORITE SOUND</p>
+    <h1>My Favorite Music</h1>
+    <p class="description">
+        Musik favorit yang selalu aku putar untuk menemani waktu belajar dan waktu luang.
+    </p>
+
+    <div class="media-box">
+        <audio controls>
+            <source src="music/favorite.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <p class="subtitle">LET'S KEEP IN TOUCH</p>
+    <h1>Contact Me</h1>
+
+    <p class="description">
+        Punya pesan atau ingin memberikan saran?
+        Silakan isi formulir di bawah ini!
+    </p>
+
+    <form class="contact-form">
+        <label>Nama:</label>
+        <input type="text" placeholder="Masukkan nama kamu" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Masukkan email kamu" required>
+
+        <label>Jenis Pesan:</label>
+        <select required>
+            <option value="">Pilih pesan</option>
+            <option>Saran</option>
+            <option>Pertanyaan</option>
+            <option>Kritik</option>
+            <option>Lainnya</option>
+        </select>
+
+        <label>Pesan:</label>
+        <textarea rows="5" placeholder="Tuliskan pesan kamu..." required></textarea>
+
+        <button type="submit">Kirim Pesan</button>
+    </form>
+</section>
